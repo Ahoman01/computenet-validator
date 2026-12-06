@@ -1,0 +1,14 @@
+{
+  "command_shape": [
+    "python -B financial_wallet.py --manifest RELEASE-MANIFEST.json --manifest-sha256 <trusted manifest sha256> --bootstrap fixtures/PUBLIC-BOOTSTRAP-REPLACEMENT.json --checkpoint fixtures/accepted-chain.json --policy PRODUCTION-MINING-ONLY-POLICY.json --policy-sha256 <trusted policy sha256> --chain <validated local chain JSON> --output <new private packet path> build-proof --producer-wallet <owner-local 0600 signer file> --address <public producer address> --workload <registered public workload JSON> --verifier-wallet <four owner-local verifier files> --start <nonce offset>",
+    "When the separately authorised mining-only network is open and you have deliberately chosen to submit, extract the candidate object from the resulting JSON. Send only that signed public record via the pinned HTTPS native records endpoint. Check canonical inclusion and successor peer agreement; a proof packet or successful upload alone is not settlement."
+  ],
+  "financial_operations": "The only new credit is a canonical block subsidy. Wallet transfers, transaction fees and customer-funded payouts are rejected by consensus and absent from the public write routes.",
+  "maturity": "Six confirmations mature a canonical subsidy. The wallet exposes mature and immature balances, and reports zero spendable during this mining-only release.",
+  "network": "computenet-mainnet-1",
+  "opening_utc": "2026-12-06T17:30:00Z",
+  "protocol_id": "sha256:784ce418c2c9ef1b9f69ee4a60c36dc60548e81ee8852ae98b0817ad9ae9f0f2",
+  "same_rules": "Use the same source, checkpoint, proof target, ordinary producer-address binding, public opening time and eligibility rules regardless of administrator. Each qualifying block needs one registered useful-work witness and fresh header work. A correct signed receipt alone earns no block and no payout.",
+  "trust": "Before preparing live work, compare the archive digest and signed, exact mining-only policy via the project public release and the owner-approved operation. Verify the published peer certificate pin. Check that live status reports the successor protocol, a validated peer and the current full chain.",
+  "wallet": "Use an owner-controlled local Ed25519 producer wallet. Its public address receives any canonical subsidy and fees. Keep it separate from verifier keys. Normal mining uses the existing public wallet only if the matching private producer key stays under the wallet owner\u2019s custody. Four verifier identities can run locally under one administration; their distinct keys certify computation, not voting weight."
+}
