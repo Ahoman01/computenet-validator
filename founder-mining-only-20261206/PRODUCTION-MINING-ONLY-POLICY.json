@@ -1,0 +1,11 @@
+{
+  "activation_height": 11,
+  "activation_not_before": 1796576100,
+  "checkpoint_head": "00000bbdddf6e8e484168da34414531c4929b89cfc6ce50de5df63185fd0d2ce",
+  "checkpoint_height": 10,
+  "checkpoint_sha256": "e6d2db6ab4cc1745a14cb52f57f3fd543d9d0401f7fca0cbc35cb4fab149819b",
+  "financial_transactions_enabled": false,
+  "network": "computenet-mainnet-1",
+  "predecessor_protocol": "sha256:ff87fc4416a5355aa12c600133b80c30f4005cc82dffa64ce82353685a8323dd",
+  "schema": "computenet.compound-mining-only-transition/v1"
+}
