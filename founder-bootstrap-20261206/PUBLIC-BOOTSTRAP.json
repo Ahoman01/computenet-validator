@@ -1,0 +1,183 @@
+{
+  "descriptor": {
+    "configuration": {
+      "checkpoint": [
+        "3af8a680109899fe966e5c871479b3987aa1d5cef2d3f27f10d4bc113ca7ef9a",
+        "00002510a566651f12d5f610205832a37c0d085dec1ad94be48fce46f19b2370",
+        "000096e61bab2a3485cddc046f200413b7699e142887b85f450a77c46b6ef47c",
+        "000088f9b3a18d58f51ea11e0b49ec1d6a5a65f124a0f2dcdcf9464f2c450544",
+        "00004b7213adc9f19a480d6aee9cd824087d786ee91bae6cbdf2bec56d97d950",
+        "000049cb07aa6a89555e33d70bb8eae3d6ca76e2c6d3a51b80bdfdf6664e13ef",
+        "00004803d9f2c72a0f1f0319f82ec310f50e30d9c3f53cefce88b9facd84de41",
+        "00007ff5283695962b8f7cfd67bc7a4f4995c152c50cb4b98f40e6592841f3cc"
+      ],
+      "entropy": {
+        "commits": {
+          "cmp_7ad8086f6e5f909b302eba25d0f0c7ff01dd6918": {
+            "payload": {
+              "commitment": "sha256:b10085c281ee5ad44aebefb66f85fbe611df12d7f02f94f1ede3fede04f2e377",
+              "manifest": "sha256:facf57efd3d9118efe6a162b69785d43794463b1094c49bbcf5b22d1ce606b0c",
+              "participant": "cmp_7ad8086f6e5f909b302eba25d0f0c7ff01dd6918",
+              "schema": "computenet.entropy-commit/v1"
+            },
+            "signature": "KI_P-xIBv1jMXbORwBqLkw4rL68oWloQdFGWQoKkdb3cWWCCGuSKeQ7bD2pFs04pa6IpjGozhUQM1Bf5diXbDg"
+          },
+          "cmp_f1a055e7e2c2a6bf3d9d940421926662cd612527": {
+            "payload": {
+              "commitment": "sha256:9b423b44bfc74c02913cf07d4c29a30aa5507692c0aad1158f7407769f270aa3",
+              "manifest": "sha256:facf57efd3d9118efe6a162b69785d43794463b1094c49bbcf5b22d1ce606b0c",
+              "participant": "cmp_f1a055e7e2c2a6bf3d9d940421926662cd612527",
+              "schema": "computenet.entropy-commit/v1"
+            },
+            "signature": "abqd-lPuwaf7rcZcWxy41gTrJMbM9bUm_ucgzDXkyI4LaThMS3xAdfBqS_spZXoNbUCf4hPfLY8mfNf_rnj-Aw"
+          }
+        },
+        "freezes": {
+          "cmp_7ad8086f6e5f909b302eba25d0f0c7ff01dd6918": {
+            "payload": {
+              "frozen_commit_set": "sha256:7f168ba521192d6e65519d0463e635d7efb119a1bd56b78e229707061d8fc966",
+              "manifest": "sha256:facf57efd3d9118efe6a162b69785d43794463b1094c49bbcf5b22d1ce606b0c",
+              "participant": "cmp_7ad8086f6e5f909b302eba25d0f0c7ff01dd6918",
+              "schema": "computenet.entropy-freeze/v1"
+            },
+            "signature": "rxhL-Kd9VS3rRLsHtp_w0wIMi_O7-b-K7m8Y_Gbxyxx_DCU5iZaWOv6xUKSLx7CQOr85rn99MUMXGhFc_GXTBg"
+          },
+          "cmp_f1a055e7e2c2a6bf3d9d940421926662cd612527": {
+            "payload": {
+              "frozen_commit_set": "sha256:7f168ba521192d6e65519d0463e635d7efb119a1bd56b78e229707061d8fc966",
+              "manifest": "sha256:facf57efd3d9118efe6a162b69785d43794463b1094c49bbcf5b22d1ce606b0c",
+              "participant": "cmp_f1a055e7e2c2a6bf3d9d940421926662cd612527",
+              "schema": "computenet.entropy-freeze/v1"
+            },
+            "signature": "__vFbZfSb_jOw2Rel0xQeH-GCzWCEZZAbhL6dR59DpH-vTZcY61dE5_UJDq3iCGyaxjw7Yf_TeSWmNb5IyERCQ"
+          }
+        },
+        "manifest": {
+          "checkpoint_head": "00007ff5283695962b8f7cfd67bc7a4f4995c152c50cb4b98f40e6592841f3cc",
+          "expires": 1796643000,
+          "network": "computenet-mainnet-1",
+          "not_before": 1796556600,
+          "participants": {
+            "cmp_7ad8086f6e5f909b302eba25d0f0c7ff01dd6918": "HTvnbqWAYuNKRrzt8iVVzShWWHHRnKInJpkEigoePR8",
+            "cmp_f1a055e7e2c2a6bf3d9d940421926662cd612527": "u8Ixh3NLPeAbk3j9tOCbIxtiWMAK42VjS_awEfSgzsU"
+          },
+          "schema": "computenet.activation-entropy/isolated-v1"
+        },
+        "reveals": {
+          "cmp_7ad8086f6e5f909b302eba25d0f0c7ff01dd6918": {
+            "payload": {
+              "frozen_commit_set": "sha256:7f168ba521192d6e65519d0463e635d7efb119a1bd56b78e229707061d8fc966",
+              "manifest": "sha256:facf57efd3d9118efe6a162b69785d43794463b1094c49bbcf5b22d1ce606b0c",
+              "participant": "cmp_7ad8086f6e5f909b302eba25d0f0c7ff01dd6918",
+              "schema": "computenet.entropy-reveal/v1",
+              "secret": "30bf06fa3b57d9cfe29d1f7d90700f722a0d9456dc5dc03c13d184960c2e38a7"
+            },
+            "signature": "GLB2hFwpCTeCL2trwL1tasG1ADi1c1ZtGV7rcJxW3piHcM-1XNu_OcXTXFWYyzwJ32qAvz-bZDyincxtJgOHBA"
+          },
+          "cmp_f1a055e7e2c2a6bf3d9d940421926662cd612527": {
+            "payload": {
+              "frozen_commit_set": "sha256:7f168ba521192d6e65519d0463e635d7efb119a1bd56b78e229707061d8fc966",
+              "manifest": "sha256:facf57efd3d9118efe6a162b69785d43794463b1094c49bbcf5b22d1ce606b0c",
+              "participant": "cmp_f1a055e7e2c2a6bf3d9d940421926662cd612527",
+              "schema": "computenet.entropy-reveal/v1",
+              "secret": "26ac3a3cd483e48f76008c993ab206fdd9ea1d2de0727655753341208735ff48"
+            },
+            "signature": "PeYE_cf65fWKAktXHR6kGbKqbhqr2HKAtzW6Q26MIBEAcMnxWipxS8IIbIMYT96_et9we-AvesYLWRhiLcRvAA"
+          }
+        }
+      },
+      "expected_protocol_id": "sha256:f1e66cca461a19a127b3ae74be83108db920e096e909eb1ebe9ea601843864ab",
+      "migration": {
+        "activation_status": "active",
+        "legacy_address": "cmp_63cc4879bc2e159c8e5a953b822513d405b614d4",
+        "new_address": "cmp_39bd77fab1819c9f48f18ed498d33cf0e53865df"
+      },
+      "policies": {
+        "sha256:7d3ab19fb2a3d5f548722c5502e96b0b0538ac7ca30a785c49eab3f9a44b8de6": [
+          {
+            "activation_height": 8,
+            "customers": {
+              "cmp_86c0e982b66f2ca0608809a4fa58b7de0c93e70d": "L6m2iIPb9YrCTv4Tx5bw30RhzTX41j7uWaWL6Hmjkm0"
+            },
+            "execution_policy_id": "sha256:bad481d2f9fc8fb34103d50f72891e47644c561a41d938a49aad8a270f8e340a",
+            "fee_units": 1,
+            "funding_accounts": [
+              "cmp_86c0e982b66f2ca0608809a4fa58b7de0c93e70d"
+            ],
+            "max_order_units": 8,
+            "network": "computenet-mainnet-1",
+            "payout_addresses": {
+              "cmp_2de0454f4270dc596ca54fcc0df56a9557f579a8": "cmp_2de0454f4270dc596ca54fcc0df56a9557f579a8",
+              "cmp_51d67a40fb2e2375e2a66bbf5ebcdd3d52f78452": "cmp_51d67a40fb2e2375e2a66bbf5ebcdd3d52f78452",
+              "cmp_52d44f5d2dec2d6d560142d74d29570e0fce0f89": "cmp_52d44f5d2dec2d6d560142d74d29570e0fce0f89",
+              "cmp_86c0e982b66f2ca0608809a4fa58b7de0c93e70d": "cmp_86c0e982b66f2ca0608809a4fa58b7de0c93e70d"
+            },
+            "retirement_height": null,
+            "reward_units": 1,
+            "schema": "computenet.proposed-funded-settlement/v1",
+            "status": "provisional-unratified",
+            "version": 1
+          },
+          {
+            "assurance": "independent-deterministic-replay",
+            "epoch": 1,
+            "network": "computenet-mainnet-1",
+            "quorum": 3,
+            "reward_units": 1,
+            "runtime_image": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+            "runtime_version": "inactive-unfunded-bootstrap-registry",
+            "schema": "computenet.verification-policy/v1",
+            "validators": {
+              "cmp_2de0454f4270dc596ca54fcc0df56a9557f579a8": "npUGws7bhGkNhke9lMAufsqZYa-P7g-sHcsYJl8lLlA",
+              "cmp_51d67a40fb2e2375e2a66bbf5ebcdd3d52f78452": "tMQM1tepBAQPCBpFDb1Z9bFVImW1r9khUpnwHJde7WA",
+              "cmp_52d44f5d2dec2d6d560142d74d29570e0fce0f89": "3vXdIHMfiVMkkdD5csnNFpNalIcQErlJbZ8HZxWh3Ww",
+              "cmp_86c0e982b66f2ca0608809a4fa58b7de0c93e70d": "L6m2iIPb9YrCTv4Tx5bw30RhzTX41j7uWaWL6Hmjkm0"
+            }
+          }
+        ]
+      },
+      "profile": {
+        "confirmation_depth": 6,
+        "initial_target": 110427941548649020598956093796432407239217743554726184882600387580788735,
+        "max_blocks": 1024,
+        "max_branches": 4,
+        "max_snapshot_bytes": 33554432,
+        "pow_limit": 1766847064778384329583297500742918515827483896875618958121606201292619775,
+        "schema": "computenet.native-accumulated-work/isolated-v1",
+        "seconds": 30,
+        "status": "isolated-unratified",
+        "window": 32
+      }
+    },
+    "issuance_enabled": false,
+    "legacy_sha256": "d005d6d861e77e6006274ac683644cb26d7fe13426664aff5f63e434dd0c0fbe",
+    "live_activation_authorized": false,
+    "mainnet_anchor": true,
+    "network": "computenet-mainnet-1",
+    "runtime_sources": {
+      "native-work-correction/activation/adapter.py": "2940ce89e9c4e872561291aafd1aa6f3cf7eea7ab4cc0cf6ca10ac8a68eb3ded",
+      "native-work-correction/compound-consensus/bootstrap_entropy.py": "c8044346fa2d6140cb2598214db8d8eccc6e521891772cdbcb2c3638f7cd4dcd",
+      "native-work-correction/compound-consensus/bridge.py": "6e806ee06c5d4b3eb1e56f608f8eb7db07196aa75c2b08535adaba3a909c8f57",
+      "native-work-correction/compound-consensus/compound.py": "ac785d21c0774e5159ca3bc6b7e005f546c48a41ad59bc942560f581556d9f89"
+    },
+    "schema": "computenet.compound-preactivation/v1"
+  },
+  "descriptor_sha256": "5d18a3d39b3acf133c4fc69f170fdbdd238866492a42715acb946f9997fefa66",
+  "funded_registry_balance": "0",
+  "private_bootstrap_keys_exported": false,
+  "review": {
+    "adapter_sha256": "4b877b7e99022e5d2b6a3c3ef5cbeff5fb2b23e64ce681d076ded8a71efd43f0",
+    "administration": "founder-operated-not-independent",
+    "automatic_payments": false,
+    "bootstrap_trust": "founder supplies timely unbiased release; independence not claimed",
+    "confirmation": "probabilistic-reorganisable-no-unconditional-loss-bound",
+    "descriptor_sha256": "5d18a3d39b3acf133c4fc69f170fdbdd238866492a42715acb946f9997fefa66",
+    "financial_records_enabled": false,
+    "initial_protocol_id": "sha256:42dfec5684734f25bbf8499ec1bb5c9d45f278dcbadc63dab25a17004d33ecf0",
+    "issuance_enabled": false,
+    "maximum_authorised_canary_units": 8,
+    "production_authorized": false,
+    "schema": "computenet.founder-bootstrap-cutover/v1"
+  },
+  "review_sha256": "8c1108327acfda6f68be56c251b473b95ca5620b949330f32ed304f554ff9160"
+}
